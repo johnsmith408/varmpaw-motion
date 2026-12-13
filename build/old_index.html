@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Varmpaw Antidragsele – lugnare promenader i sex färger</title>
+<meta name="description" content="Varmpaw Antidragsele med frontring som minskar draget. Sex färger, fyra storlekar, 449 kr. Fri frakt över 499 kr och 30 dagars öppet köp.">
+<meta name="theme-color" content="#c8261c">
+<link rel="preload" href="https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz55SSPQuCQF3t8uOwiUL-taUTtap9Gayo.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Schibsted Grotesk";src:url("https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz55SSPQuCQF3t8uOwiUL-taUTtap9Gayo.woff2") format("woff2");font-weight:400 900;font-display:swap}
+@property --bgA{syntax:"<color>";inherits:true;initial-value:#ff6a4d}
+@property --bgB{syntax:"<color>";inherits:true;initial-value:#c8261c}
+@property --deep{syntax:"<color>";inherits:true;initial-value:#7a120d}
+@property --glow{syntax:"<color>";inherits:true;initial-value:#ffd2b8}
+@property --ink{syntax:"<color>";inherits:true;initial-value:#fff6f0}
+@property --sub{syntax:"<color>";inherits:true;initial-value:#ffd9cc}
+@property --acc{syntax:"<color>";inherits:true;initial-value:#ffe14a}
+@property --accInk{syntax:"<color>";inherits:true;initial-value:#2a0805}
+@property --word{syntax:"<color>";inherits:true;initial-value:#ffffff26}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:"Schibsted Grotesk",system-ui,sans-serif;background:#0d0d0d;color:#141414;overflow-x:hidden}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit}
+img{display:block;max-width:100%}
+:root{--u:min(calc(100vw / 1440),calc(100vh / 900));--ease:cubic-bezier(.2,.8,.2,1);--spring:cubic-bezier(.34,1.56,.64,1)}
+
+/* ---------- HERO STAGE ---------- */
+.stage{position:relative;height:100vh;height:100svh;min-height:620px;overflow:hidden;color:var(--ink);
+ background:radial-gradient(ellipse 60% 55% at 58% 52%,var(--glow) 0%,transparent 62%),linear-gradient(160deg,var(--bgA) 0%,var(--bgB) 58%,var(--deep) 100%);
+ transition:--bgA 1.1s var(--ease),--bgB 1.1s var(--ease),--deep 1.1s var(--ease),--glow 1.1s var(--ease),--ink 1.1s var(--ease),--sub 1.1s var(--ease),--acc 1.1s var(--ease),--accInk 1.1s var(--ease),--word 1.1s var(--ease)}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.08;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.frame{position:absolute;left:50%;top:50%;width:calc(1440 * var(--u));height:calc(900 * var(--u));transform:translate(-50%,-50%)}
+
+/* header */
+.top{position:absolute;left:calc(56*var(--u));right:calc(56*var(--u));top:calc(36*var(--u));display:flex;align-items:center;justify-content:space-between;z-index:20}
+.logo{display:flex;align-items:center;gap:calc(10*var(--u));font-weight:800;font-size:calc(24*var(--u));letter-spacing:-.02em;text-decoration:none}
+.logo svg{width:calc(30*var(--u));height:calc(30*var(--u))}
+.nav{display:flex;gap:calc(34*var(--u));font-size:calc(15*var(--u));font-weight:600;color:var(--sub)}
+.nav a{text-decoration:none;transition:color .3s}
+.nav a:hover{color:var(--ink)}
+.bag{position:relative;display:flex;align-items:center;gap:calc(10*var(--u));font-weight:700;font-size:calc(15*var(--u));border:2px solid var(--ink);border-radius:999px;padding:calc(10*var(--u)) calc(20*var(--u))}
+.bag svg{width:calc(20*var(--u));height:calc(20*var(--u))}
+.bag .n{min-width:calc(22*var(--u));height:calc(22*var(--u));border-radius:999px;background:var(--acc);color:var(--accInk);display:grid;place-items:center;font-size:calc(12*var(--u));font-weight:800;transition:transform .5s var(--spring)}
+.bag.bump .n{transform:scale(1.45)}
+
+/* ship bar */
+.ship{position:absolute;left:50%;top:calc(104*var(--u));transform:translateX(-50%);display:flex;align-items:center;gap:calc(14*var(--u));font-size:calc(13*var(--u));font-weight:600;color:var(--sub);z-index:10;white-space:nowrap}
+.ship .track{width:calc(180*var(--u));height:calc(6*var(--u));border-radius:9px;background:color-mix(in srgb,var(--ink) 22%,transparent);overflow:hidden}
+.ship .fill{height:100%;width:0;background:var(--acc);border-radius:9px;transition:width .9s var(--ease)}
+.ship b{color:var(--ink)}
+
+/* giant word */
+.word{position:absolute;left:0;right:0;top:calc(150*var(--u));text-align:center;font-weight:900;font-size:calc(300*var(--u));line-height:.86;letter-spacing:-.055em;color:var(--word);white-space:nowrap;pointer-events:none;user-select:none;z-index:1}
+.word .l{display:inline-block;overflow:hidden;vertical-align:top}
+.word .l>span{display:inline-block;transform:translateY(0)}
+.word.out .l>span{transform:translateY(-112%);transition:transform .32s cubic-bezier(.6,0,.8,.3)}
+.word.pre .l>span{transform:translateY(112%);transition:none}
+.word.in .l>span{transform:translateY(0);transition:transform .82s cubic-bezier(.16,1,.3,1)}
+
+/* hex badges */
+.hex{position:absolute;width:calc(118*var(--u));height:calc(132*var(--u));display:grid;place-items:center;text-align:center;z-index:6;color:var(--ink);transition:transform .9s var(--ease)}
+.hex::before{content:"";position:absolute;inset:0;background:color-mix(in srgb,var(--ink) 14%,transparent);border:0;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.hex::after{content:"";position:absolute;inset:2px;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);border:0;background:transparent;outline:2px solid color-mix(in srgb,var(--ink) 40%,transparent);outline-offset:-6px}
+.hex div{position:relative;font-size:calc(12*var(--u));font-weight:600;line-height:1.2;color:var(--sub);padding:0 calc(14*var(--u))}
+.hex b{display:block;font-size:calc(24*var(--u));font-weight:900;color:var(--ink);letter-spacing:-.02em}
+.hex.h1{left:calc(330*var(--u));top:calc(270*var(--u))}
+.hex.h2{left:calc(300*var(--u));top:calc(560*var(--u))}
+.hex.h3{left:calc(1000*var(--u));top:calc(220*var(--u))}
+
+/* product */
+.prodWrap{position:absolute;left:calc(470*var(--u));top:calc(205*var(--u));width:calc(560*var(--u));height:calc(520*var(--u));z-index:5;will-change:transform}
+.floor{position:absolute;left:12%;right:12%;bottom:2%;height:9%;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--deep) 70%,transparent),transparent);filter:blur(4px);transition:opacity .4s}
+.prod{position:absolute;inset:0;display:grid;place-items:center}
+.prod img{max-width:100%;max-height:100%;object-fit:contain;animation:bob 5.5s ease-in-out infinite}
+.prod.out{transform:translateX(-34%) rotate(-7deg);opacity:0;transition:transform .38s cubic-bezier(.6,0,.8,.3),opacity .3s}
+.prod.pre{transform:translateX(34%) rotate(7deg);opacity:0;transition:none}
+.prod.in{transform:none;opacity:1;transition:transform .82s cubic-bezier(.16,1,.3,1),opacity .5s}
+@keyframes bob{0%,100%{translate:0 0;rotate:0deg}50%{translate:0 calc(-14*var(--u));rotate:-1.2deg}}
+
+/* info column */
+.info{position:absolute;left:calc(1060*var(--u));top:calc(370*var(--u));width:calc(330*var(--u));z-index:8}
+.kicker{font-size:calc(13*var(--u));font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--sub)}
+.info h1{font-size:calc(46*var(--u));font-weight:900;line-height:.98;letter-spacing:-.035em;margin:calc(10*var(--u)) 0 calc(14*var(--u))}
+.info p{font-size:calc(15*var(--u));line-height:1.45;color:var(--sub);margin-bottom:calc(18*var(--u))}
+.price{display:flex;align-items:baseline;gap:calc(12*var(--u));margin-bottom:calc(18*var(--u))}
+.price b{font-size:calc(34*var(--u));font-weight:900;letter-spacing:-.03em}
+.price span{font-size:calc(13*var(--u));color:var(--sub)}
+.sizes{display:flex;gap:calc(8*var(--u));margin-bottom:calc(8*var(--u))}
+.sizes button{flex:1;height:calc(46*var(--u));border-radius:calc(12*var(--u));border:2px solid color-mix(in srgb,var(--ink) 45%,transparent);font-weight:800;font-size:calc(15*var(--u));transition:background .25s,color .25s,border-color .25s,transform .25s}
+.sizes button:hover{border-color:var(--ink)}
+.sizes button.on{background:var(--ink);color:var(--deep);border-color:var(--ink)}
+.sizes.shake{animation:shake .45s}
+@keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+.hint{font-size:calc(12*var(--u));color:var(--sub);min-height:calc(18*var(--u));margin-bottom:calc(12*var(--u))}
+.add{width:100%;height:calc(58*var(--u));border-radius:999px;background:var(--acc);color:var(--accInk);font-weight:900;font-size:calc(17*var(--u));display:flex;align-items:center;justify-content:center;gap:calc(10*var(--u));transition:transform .25s var(--spring)}
+.add:hover{transform:scale(1.03)}
+.add:active{transform:scale(.97)}
+.add kbd,.keys kbd{font:inherit;font-size:.72em;font-weight:800;border:1.5px solid currentColor;border-radius:6px;padding:0 .4em;opacity:.7}
+.trust{display:flex;gap:calc(16*var(--u));margin-top:calc(14*var(--u));font-size:calc(12*var(--u));font-weight:600;color:var(--sub)}
+
+/* selector */
+.sel{position:absolute;left:calc(56*var(--u));right:calc(56*var(--u));bottom:calc(36*var(--u));display:flex;align-items:flex-end;justify-content:space-between;z-index:12}
+.thumbs{display:flex;gap:calc(12*var(--u))}
+.th{position:relative;width:calc(112*var(--u));height:calc(104*var(--u));border-radius:calc(18*var(--u));border:2px solid color-mix(in srgb,var(--ink) 25%,transparent);display:grid;place-items:center;padding:calc(10*var(--u));transition:border-color .3s,transform .4s var(--spring),background .3s}
+.th:hover{transform:translateY(calc(-6*var(--u)));border-color:var(--ink)}
+.th img{max-height:calc(58*var(--u));object-fit:contain}
+.th .nm{position:absolute;left:0;right:0;bottom:calc(7*var(--u));font-size:calc(11*var(--u));font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--sub)}
+.th .no{position:absolute;left:calc(10*var(--u));top:calc(7*var(--u));font-size:calc(10*var(--u));font-weight:800;color:var(--sub)}
+.th.on{border-color:var(--ink);background:color-mix(in srgb,var(--ink) 12%,transparent)}
+.th .pill{position:absolute;top:calc(-13*var(--u));left:50%;transform:translateX(-50%) scale(0);background:var(--ink);color:var(--deep);font-size:calc(10*var(--u));font-weight:900;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:calc(4*var(--u)) calc(10*var(--u));transition:transform .45s var(--spring)}
+.th.on .pill{transform:translateX(-50%) scale(1)}
+.ctrl{display:flex;align-items:center;gap:calc(18*var(--u))}
+.counter{font-weight:900;font-size:calc(15*var(--u));letter-spacing:.04em}
+.counter i{font-style:normal;color:var(--sub)}
+.arr{width:calc(54*var(--u));height:calc(54*var(--u));border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center;transition:background .25s,color .25s}
+.arr:hover{background:var(--ink);color:var(--deep)}
+.arr svg{width:calc(20*var(--u));height:calc(20*var(--u))}
+.prog{position:absolute;left:0;right:0;bottom:0;height:3px;background:color-mix(in srgb,var(--ink) 12%,transparent);z-index:12}
+.prog i{display:block;height:100%;width:0;background:var(--ink)}
+.keys{position:absolute;right:calc(56*var(--u));top:calc(104*var(--u));font-size:calc(12*var(--u));color:var(--sub);z-index:10;display:flex;gap:calc(14*var(--u))}
+
+/* intro */
+.intro .word .l>span{transform:translateY(112%)}
+.intro .prod{opacity:0;transform:translateY(12%) scale(.92)}
+.intro .info,.intro .sel,.intro .top,.intro .hex,.intro .ship,.intro .keys{opacity:0;transform:translateY(20px)}
+.info,.sel,.top,.ship,.keys{transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.ship{transform:translateX(-50%)}
+.intro .ship{transform:translate(-50%,20px)}
+
+/* flyer */
+.flyer{position:fixed;left:0;top:0;width:110px;z-index:200;pointer-events:none}
+
+/* ---------- MINI CART ---------- */
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .35s;z-index:300}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100vw);background:#faf8f5;color:#141414;z-index:301;transform:translateX(100%);transition:transform .5s cubic-bezier(.16,1,.3,1);display:flex;flex-direction:column}
+.open .scrim{opacity:1;pointer-events:auto}
+.open .drawer{transform:none}
+.dh{display:flex;align-items:center;justify-content:space-between;padding:22px 24px;border-bottom:2px solid #141414}
+.dh h3{font-size:22px;font-weight:900;letter-spacing:-.02em}
+.dh button{font-size:28px;line-height:1}
+.dship{padding:14px 24px;font-size:13px;font-weight:600;border-bottom:1px solid #e3ded7}
+.dship .track{height:6px;background:#e9e4dc;border-radius:9px;margin-top:8px;overflow:hidden}
+.dship .fill{height:100%;background:#1f8a4c;width:0;transition:width .6s var(--ease)}
+.items{flex:1;overflow:auto;padding:8px 24px}
+.it{display:grid;grid-template-columns:72px 1fr auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid #e3ded7}
+.it .im{width:72px;height:72px;border-radius:14px;background:#efeae3;display:grid;place-items:center;padding:6px}
+.it .im img{max-height:60px}
+.it h4{font-size:15px;font-weight:800}
+.it small{display:block;font-size:12px;color:#6b655d;margin-top:2px}
+.qty{display:inline-flex;align-items:center;border:1.5px solid #141414;border-radius:999px;margin-top:8px}
+.qty button{width:28px;height:26px;font-weight:800}
+.qty span{min-width:20px;text-align:center;font-size:13px;font-weight:800}
+.it .pr{font-weight:800;font-size:15px}
+.empty{padding:40px 0;text-align:center;color:#6b655d}
+.up{margin:0 24px 14px;border:2px solid #141414;border-radius:16px;padding:12px;display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center}
+.up img{width:56px;height:56px;object-fit:cover;border-radius:10px}
+.up b{font-size:14px;display:block}
+.up small{font-size:12px;color:#6b655d}
+.up button{border:2px solid #141414;border-radius:999px;padding:8px 14px;font-weight:800;font-size:13px}
+.df{padding:18px 24px 26px;border-top:2px solid #141414}
+.row{display:flex;justify-content:space-between;font-weight:800;font-size:17px;margin-bottom:12px}
+.go{display:flex;align-items:center;justify-content:center;width:100%;height:56px;border-radius:999px;background:#141414;color:#fff;font-weight:900;font-size:16px;text-decoration:none}
+.pay{display:flex;justify-content:center;gap:8px;margin-top:12px}
+.pay span{font-size:11px;font-weight:800;border:1.5px solid #141414;border-radius:6px;padding:3px 7px}
+
+/* ---------- BELOW THE FOLD ---------- */
+.sec{background:#faf8f5;padding:110px 6vw}
+.wrap{max-width:1240px;margin:0 auto}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#c8261c}
+.h2{font-size:clamp(38px,5.4vw,78px);font-weight:900;line-height:.95;letter-spacing:-.045em;margin:14px 0 22px}
+.lead{font-size:19px;line-height:1.5;color:#4a453f;max-width:640px}
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:70px;align-items:center}
+.ph{border-radius:28px;overflow:hidden;border:2px solid #141414;aspect-ratio:1;background:#e9e4dc}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.ph:hover img{transform:scale(1.04)}
+.feats{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:34px}
+.f{border:2px solid #141414;border-radius:22px;padding:22px}
+.f .ic{width:44px;height:50px;display:grid;place-items:center;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:#141414;color:#ffe14a;font-weight:900;margin-bottom:14px}
+.f h3{font-size:19px;font-weight:900;letter-spacing:-.02em;margin-bottom:6px}
+.f p{font-size:15px;line-height:1.45;color:#4a453f}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.vis{opacity:1;transform:none}
+
+.marq{background:#141414;color:#faf8f5;overflow:hidden;padding:26px 0;white-space:nowrap}
+.marq div{display:inline-flex;gap:48px;font-size:clamp(28px,4vw,54px);font-weight:900;letter-spacing:-.03em;animation:mq 28s linear infinite}
+.marq span{display:inline-flex;align-items:center;gap:48px}
+.marq span::after{content:"";width:22px;height:25px;background:#ffe14a;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px}
+.step{border:2px solid #141414;border-radius:24px;padding:28px;background:#fff}
+.step .n{font-size:64px;font-weight:900;letter-spacing:-.05em;line-height:1;color:#c8261c}
+.step h3{font-size:22px;font-weight:900;margin:16px 0 8px;letter-spacing:-.02em}
+.step p{font-size:15px;line-height:1.5;color:#4a453f}
+
+.combo{background:#141414;color:#faf8f5}
+.combo .lead{color:#c9c3ba}
+.combo .eyebrow{color:#ffe14a}
+.cbox{border:2px solid #faf8f5;border-radius:28px;padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}
+.cbox .pics{display:flex;align-items:center;gap:10px}
+.cbox .pics div{flex:1;aspect-ratio:1;border-radius:18px;background:#262421;display:grid;place-items:center;padding:12px}
+.cbox .pics img{max-height:100%;object-fit:contain}
+.cbox .pl{font-size:34px;font-weight:900}
+.cbox ul{list-style:none;margin:16px 0 22px}
+.cbox li{padding:9px 0;border-bottom:1px solid #3a3733;display:flex;justify-content:space-between;font-weight:600}
+.cbox .tot{font-size:30px;font-weight:900;letter-spacing:-.03em}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:56px;padding:0 30px;border-radius:999px;background:#ffe14a;color:#141414;font-weight:900;font-size:16px}
+
+.faq{max-width:860px}
+.q{border-bottom:2px solid #141414}
+.q button{width:100%;display:flex;justify-content:space-between;align-items:center;text-align:left;padding:24px 0;font-size:20px;font-weight:800;letter-spacing:-.01em}
+.q button span{font-size:28px;transition:transform .4s var(--ease)}
+.q.on button span{transform:rotate(45deg)}
+.q .a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s var(--ease)}
+.q.on .a{grid-template-rows:1fr}
+.q .a>div{overflow:hidden;font-size:16px;line-height:1.6;color:#4a453f}
+.q .a p{padding-bottom:24px}
+
+.guar{display:grid;grid-template-columns:repeat(4,1fr);border:2px solid #141414;border-radius:24px;overflow:hidden;margin-top:60px}
+.guar div{padding:24px;border-right:2px solid #141414}
+.guar div:last-child{border-right:0}
+.guar b{display:block;font-size:17px;font-weight:900;margin-bottom:4px}
+.guar small{font-size:14px;color:#4a453f}
+
+footer{background:#141414;color:#c9c3ba;padding:60px 6vw 40px;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer .big{font-size:clamp(60px,12vw,190px);font-weight:900;letter-spacing:-.06em;color:#faf8f5;line-height:.85;margin-bottom:30px;width:100%}
+footer a{text-decoration:none}
+
+/* mobile sticky */
+.mbar{display:none}
+
+/* ---------- MOBILE ---------- */
+@media (max-width:860px){
+ :root{--u:calc(100vw / 390)}
+ .stage{height:auto;min-height:100svh}
+ .frame{position:relative;left:0;top:0;transform:none;width:100%;height:auto;padding-bottom:calc(120*var(--u));display:flex;flex-direction:column}
+ .top{position:relative;left:auto;right:auto;top:auto;padding:calc(16*var(--u)) calc(18*var(--u))}
+ .logo{font-size:calc(20*var(--u))}
+ .logo svg{width:calc(26*var(--u));height:calc(26*var(--u))}
+ .nav,.keys{display:none}
+ .bag{font-size:calc(13*var(--u));padding:calc(7*var(--u)) calc(14*var(--u))}
+ .bag svg{width:calc(17*var(--u));height:calc(17*var(--u))}
+ .bag .n{min-width:calc(20*var(--u));height:calc(20*var(--u));font-size:calc(11*var(--u))}
+ .ship{position:relative;left:auto;top:auto;transform:none;justify-content:center;font-size:calc(12*var(--u));padding:0 calc(18*var(--u))}
+ .intro .ship{transform:translateY(20px)}
+ .ship .track{width:calc(90*var(--u))}
+ .word{top:calc(118*var(--u));font-size:calc(108*var(--u))}
+ .prodWrap{position:relative;left:auto;top:auto;width:calc(330*var(--u));height:calc(300*var(--u));margin:calc(34*var(--u)) auto 0}
+ .hex{width:calc(76*var(--u));height:calc(86*var(--u))}
+ .hex b{font-size:calc(16*var(--u))}
+ .hex div{font-size:calc(9*var(--u));padding:0 calc(8*var(--u))}
+ .hex.h1{left:calc(8*var(--u));top:calc(250*var(--u))}
+ .hex.h2{display:none}
+ .hex.h3{left:auto;right:calc(8*var(--u));top:calc(130*var(--u))}
+ .sel{position:relative;left:auto;right:auto;bottom:auto;order:5;padding:calc(8*var(--u)) calc(18*var(--u)) 0;flex-direction:column;align-items:stretch;gap:calc(12*var(--u))}
+ .thumbs{gap:calc(8*var(--u));overflow-x:auto;scrollbar-width:none;padding-top:calc(14*var(--u))}
+ .thumbs::-webkit-scrollbar{display:none}
+ .th{flex:0 0 calc(76*var(--u));width:calc(76*var(--u));height:calc(76*var(--u));border-radius:calc(14*var(--u))}
+ .th img{max-height:calc(40*var(--u))}
+ .th .nm{font-size:calc(9*var(--u));bottom:calc(5*var(--u))}
+ .th .no{display:none}
+ .th .pill{font-size:calc(8*var(--u));top:calc(-10*var(--u))}
+ .ctrl{display:none}
+ .info{position:relative;left:auto;top:auto;width:auto;order:6;padding:calc(18*var(--u)) calc(18*var(--u)) 0}
+ .kicker{font-size:calc(11*var(--u))}
+ .info h1{font-size:calc(34*var(--u))}
+ .info p{font-size:calc(14*var(--u))}
+ .price b{font-size:calc(28*var(--u))}
+ .price span{font-size:calc(12*var(--u))}
+ .sizes button{height:calc(48*var(--u));font-size:calc(15*var(--u));border-radius:calc(12*var(--u))}
+ .hint{font-size:calc(12*var(--u))}
+ .add{height:calc(56*var(--u));font-size:calc(16*var(--u))}
+ .add kbd{display:none}
+ .trust{font-size:calc(11*var(--u));gap:calc(10*var(--u));flex-wrap:wrap}
+ .prog{display:none}
+ .sec{padding:70px 20px}
+ .split,.cbox{grid-template-columns:1fr;gap:34px}
+ .feats,.how{grid-template-columns:1fr}
+ .guar{grid-template-columns:1fr 1fr}
+ .guar div:nth-child(2){border-right:0}
+ .guar div:nth-child(-n+2){border-bottom:2px solid #141414}
+ .lead{font-size:17px}
+ .q button{font-size:17px}
+ .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:150;align-items:center;gap:12px;background:#141414;color:#fff;border-radius:999px;padding:8px 8px 8px 20px;transform:translateY(130%);transition:transform .5s var(--ease)}
+ .mbar.show{transform:none}
+ .mbar div{flex:1;font-size:13px;font-weight:700;line-height:1.2}
+ .mbar div b{display:block;font-size:16px}
+ .mbar button{height:46px;padding:0 22px;border-radius:999px;background:#ffe14a;color:#141414;font-weight:900}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+
+<section class="stage intro" id="stage" aria-label="Välj färg">
+ <div class="grain"></div>
+ <div class="frame" id="frame">
+  <header class="top">
+   <a class="logo" href="#"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><ellipse cx="16" cy="21" rx="7" ry="6"/><ellipse cx="7" cy="13" rx="3" ry="4"/><ellipse cx="25" cy="13" rx="3" ry="4"/><ellipse cx="12" cy="7" rx="3" ry="4"/><ellipse cx="20" cy="7" rx="3" ry="4"/></svg>Varmpaw</a>
+   <nav class="nav"><a href="#sele">Selen</a><a href="#sa-funkar">Så funkar den</a><a href="#paket">Paket</a><a href="#faq">Frågor</a></nav>
+   <button class="bag" id="bagBtn" aria-label="Öppna varukorgen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Varukorg <span class="n" id="bagN">0</span></button>
+  </header>
+
+  <div class="ship" id="ship"><span id="shipTxt">Fri frakt över <b>499 kr</b></span><div class="track"><div class="fill" id="shipFill"></div></div></div>
+  <div class="keys"><span><kbd>←</kbd> <kbd>→</kbd> Färg</span><span><kbd>1</kbd>–<kbd>4</kbd> Storlek</span><span><kbd>B</kbd> Köp</span></div>
+
+  <div class="word" id="word" aria-hidden="true"></div>
+
+  <div class="hex h1"><div><b>Frontring</b>minskar draget</div></div>
+  <div class="hex h2"><div><b>4</b>justerpunkter</div></div>
+  <div class="hex h3"><div><b>Reflex</b>syns i mörker</div></div>
+
+  <div class="prodWrap" id="prodWrap"><div class="floor"></div><div class="prod" id="prod"><img id="prodImg" alt="Varmpaw Antidragsele" width="754" height="686"></div></div>
+
+  <div class="info" id="sele">
+   <div class="kicker" id="kick">02 / Lingon</div>
+   <h1>Antidragsele</h1>
+   <p>Kopplet fäster fram på bröstet. När hunden drar vänds den mjukt mot dig, så promenaden blir lugnare utan tryck mot halsen.</p>
+   <div class="price"><b>449 kr</b><span>inkl. moms</span></div>
+   <div class="sizes" id="sizes" role="group" aria-label="Storlek"><button data-s="0">S</button><button data-s="1">M</button><button data-s="2">L</button><button data-s="3">XL</button></div>
+   <div class="hint" id="hint">Välj storlek. Fel storlek? Byt gratis.</div>
+   <button class="add" id="addBtn">Lägg i varukorgen <kbd>B</kbd></button>
+   <div class="trust"><span>✓ 30 dagars öppet köp</span><span>✓ Skickas från lager</span><span>✓ Klarna</span></div>
+  </div>
+
+  <div class="sel">
+   <div class="thumbs" id="thumbs"></div>
+   <div class="ctrl"><button class="arr" id="prev" aria-label="Föregående färg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 5l-7 7 7 7"/></svg></button><span class="counter" id="count">02 <i>/ 06</i></span><button class="arr" id="next" aria-label="Nästa färg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
+ </div>
+ <div class="prog"><i id="progBar"></i></div>
+</section>
+
+<div class="marq" aria-hidden="true"><div><span>Lugnare promenader</span><span>Sex färger</span><span>Ingen press mot halsen</span><span>Fyra storlekar</span><span>Lugnare promenader</span><span>Sex färger</span><span>Ingen press mot halsen</span><span>Fyra storlekar</span></div></div>
+
+<section class="sec" id="sa-funkar">
+ <div class="wrap split">
+  <div class="rv">
+   <div class="eyebrow">Så funkar den</div>
+   <h2 class="h2">Hunden drar.<br>Selen svänger.</h2>
+   <p class="lead">En vanlig sele fäster på ryggen, så hunden kan luta hela kroppen framåt. Med kopplet i frontringen leds draget åt sidan och hunden vänder sig mot dig. Ni går i samma takt, helt utan ryck.</p>
+   <div class="feats">
+    <div class="f"><div class="ic">1</div><h3>Frontring</h3><p>Kopplet sitter på bröstet och styr hunden mjukt mot dig.</p></div>
+    <div class="f"><div class="ic">2</div><h3>Ryggring</h3><p>För lugna stunder, löpning eller när ni tränat klart.</p></div>
+    <div class="f"><div class="ic">3</div><h3>Justerbar</h3><p>Ställ in hals och bröst så selen sitter utan att skava.</p></div>
+    <div class="f"><div class="ic">4</div><h3>Reflexsömmar</h3><p>Syns i billjus under mörka svenska vinterkvällar.</p></div>
+   </div>
+  </div>
+  <div class="ph rv"><img src="https://cdn.shopify.com/s/files/1/0664/3754/6191/files/vinterpromenad-paketet-4.jpg?width=900" alt="Antidragsele, så fungerar frontringen" loading="lazy"></div>
+ </div>
+</section>
+
+<section class="sec" style="background:#efeae3">
+ <div class="wrap">
+  <div class="rv"><div class="eyebrow">Tre steg</div><h2 class="h2">Klar på en minut.</h2></div>
+  <div class="how">
+   <div class="step rv"><div class="n">01</div><h3>Mät bröstet</h3><p>Mät runt den bredaste delen av bröstkorgen, precis bakom frambenen. Ligger hunden mellan två storlekar, välj den större.</p></div>
+   <div class="step rv"><div class="n">02</div><h3>Ställ in remmarna</h3><p>Två fingrar ska få plats under remmarna. Selen ska inte glida runt när hunden rör sig.</p></div>
+   <div class="step rv"><div class="n">03</div><h3>Koppla fram</h3><p>Fäst kopplet i frontringen och gå. Ge belöning när kopplet hänger löst, så lär sig hunden snabbare.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec combo" id="paket">
+ <div class="wrap split">
+  <div class="rv">
+   <div class="eyebrow">Mest valda</div>
+   <h2 class="h2">Sele + koppel<br>i samma färg.</h2>
+   <p class="lead">Lägg till Varmpaw Vardagskoppel i matchande färg. Tillsammans landar ordern över 499 kr, så frakten blir gratis.</p>
+  </div>
+  <div class="cbox rv">
+   <div class="pics"><div><img id="cSele" alt="Sele" loading="lazy"></div><span class="pl">+</span><div><img src="https://cdn.shopify.com/s/files/1/0664/3754/6191/files/vinterpromenad-paketet-3.jpg?width=400" alt="Koppel" style="border-radius:12px;object-fit:cover;width:100%;height:100%" loading="lazy"></div></div>
+   <div>
+    <ul><li><span>Antidragsele, <em id="cName">Lingon</em></span><span>449 kr</span></li><li><span>Vardagskoppel</span><span>249 kr</span></li><li><span>Frakt</span><span>0 kr</span></li></ul>
+    <div class="tot">698 kr</div>
+    <p style="font-size:13px;color:#c9c3ba;margin:6px 0 18px">Storleken väljer du ovanför.</p>
+    <button class="btn" id="comboBtn">Lägg båda i varukorgen</button>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="faq">
+ <div class="wrap">
+  <div class="rv"><div class="eyebrow">Frågor</div><h2 class="h2">Bra att veta.</h2></div>
+  <div class="faq">
+   <div class="q"><button>Vilken storlek ska jag välja?<span>+</span></button><div class="a"><div><p>Mät bröstomfånget bakom frambenen och jämför med storleksguiden på produktsidan. Ligger hunden mellan två storlekar, välj den större och dra åt remmarna.</p></div></div></div>
+   <div class="q"><button>Slutar hunden dra direkt?<span>+</span></button><div class="a"><div><p>Selen gör det svårare för hunden att dra med full kraft, men den ersätter inte träning. De flesta märker skillnad redan första promenaden när de kombinerar selen med belöning för löst koppel.</p></div></div></div>
+   <div class="q"><button>Kan jag byta storlek eller ångra köpet?<span>+</span></button><div class="a"><div><p>Ja. Du har 30 dagars öppet köp. Hör av dig så hjälper vi dig med byte eller retur.</p></div></div></div>
+   <div class="q"><button>Hur betalar jag?<span>+</span></button><div class="a"><div><p>Du betalar i Shopifys säkra kassa med kort, Apple Pay, Google Pay eller Klarna.</p></div></div></div>
+   <div class="q"><button>Hur tvättar jag selen?<span>+</span></button><div class="a"><div><p>Handtvätta i ljummet vatten med mild tvål och låt lufttorka.</p></div></div></div>
+  </div>
+  <div class="guar rv"><div><b>30 dagars öppet köp</b><small>Byt eller returnera</small></div><div><b>Fri frakt</b><small>Över 499 kr</small></div><div><b>Säker kassa</b><small>Shopify Payments</small></div><div><b>Klarna</b><small>Betala senare</small></div></div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <div class="big">Varmpaw</div>
+  <div>© 2026 Varmpaw. Lugnare promenader för svenska hundar.</div>
+  <div style="display:flex;gap:22px"><a href="https://t0zt25-ew.myshopify.com/policies/refund-policy">Returer</a><a href="https://t0zt25-ew.myshopify.com/policies/privacy-policy">Integritet</a><a href="https://t0zt25-ew.myshopify.com/policies/terms-of-service">Villkor</a></div>
+ </div>
+</footer>
+
+<div class="mbar" id="mbar"><div><span id="mName">Antidragsele · Lingon</span><b>449 kr</b></div><button id="mAdd">Köp nu</button></div>
+
+<div id="cartRoot">
+ <div class="scrim" id="scrim"></div>
+ <aside class="drawer" aria-label="Varukorg">
+  <div class="dh"><h3>Varukorg</h3><button id="close" aria-label="Stäng">×</button></div>
+  <div class="dship" id="dship"></div>
+  <div class="items" id="items"></div>
+  <div class="up" id="up"><img src="https://cdn.shopify.com/s/files/1/0664/3754/6191/files/vinterpromenad-paketet-3.jpg?width=200" alt=""><div><b>Vardagskoppel</b><small id="upTxt">Matchande färg · 249 kr</small></div><button id="upAdd">Lägg till</button></div>
+  <div class="df"><div class="row"><span>Totalt</span><span id="tot">0 kr</span></div><a class="go" id="go" href="#">Till kassan</a><div class="pay"><span>VISA</span><span>Mastercard</span><span>Klarna</span><span>Apple Pay</span><span>G Pay</span></div></div>
+ </aside>
+</div>
+
+<script>
+(()=>{
+const CDN="https://cdn.shopify.com/s/files/1/0664/3754/6191/files/";
+const SHOP="https://t0zt25-ew.myshopify.com";
+const FREE=499;
+const C=[
+ {id:"svart",name:"Midnatt",color:"Svart",img:"sele-svart.webp",v:[46646879518927,46646879551695,46646879584463,46646879617231],leash:46646886793423,
+  t:{bgA:"#2b3134",bgB:"#14181a",deep:"#050607",glow:"#46524f",ink:"#f3f6ee",sub:"#b9c2b6",acc:"#c8ff3a",accInk:"#0c1200",word:"#ffffff14"}},
+ {id:"rod",name:"Lingon",color:"Röd",img:"sele-rod.webp",v:[46646879649999,46646879682767,46646879715535,46646879748303],leash:46646886826191,
+  t:{bgA:"#ff6a4d",bgB:"#c8261c",deep:"#6e0f0a",glow:"#ffb89a",ink:"#fff6f0",sub:"#ffd9cc",acc:"#ffe14a",accInk:"#2a0805",word:"#ffffff26"}},
+ {id:"bla",name:"Fjord",color:"Blå",img:"sele-bla.webp",v:[46646879781071,46646879813839,46646879846607,46646879879375],leash:46646886858959,
+  t:{bgA:"#4fb4ff",bgB:"#1257b8",deep:"#06275a",glow:"#a8ddff",ink:"#f2f9ff",sub:"#cfe8ff",acc:"#ffe14a",accInk:"#071a33",word:"#ffffff24"}},
+ {id:"lila",name:"Ljung",color:"Lila",img:"sele-lila.webp",v:[46646879912143,46646879944911,46646879977679,46646880010447],leash:46646886891727,
+  t:{bgA:"#b896ff",bgB:"#6a3cc8",deep:"#2c1366",glow:"#e2d3ff",ink:"#fbf7ff",sub:"#e4d8ff",acc:"#b8ff5c",accInk:"#170a33",word:"#ffffff24"}},
+ {id:"rosa",name:"Ros",color:"Rosa",img:"sele-rosa.webp",v:[46646880043215,46646880075983,46646880108751,46646880141519],leash:46646886924495,
+  t:{bgA:"#ffb3cf",bgB:"#e0608f",deep:"#7d1e46",glow:"#ffe0ec",ink:"#fffafc",sub:"#ffe3ee",acc:"#2a1020",accInk:"#ffe3ee",word:"#ffffff2e"}},
+ {id:"gron",name:"Mossa",color:"Grön",img:"sele-gron.webp",v:[46646880174287,46646880207055,46646880239823,46646880272591],leash:46646886957263,
+  t:{bgA:"#9bd774",bgB:"#3d7d33",deep:"#14361a",glow:"#d6f5b8",ink:"#f7fff1",sub:"#dcf3cc",acc:"#ffe14a",accInk:"#132a0e",word:"#ffffff26"}}
+];
+const SZ=["S","M","L","XL"];
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const stage=$("#stage"), word=$("#word"), prod=$("#prod"), img=$("#prodImg");
+let cur=1, size=-1, busy=false, timer=null, startT=0;
+const AUTOPLAY=4200;
+const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+
+// preload
+C.forEach(c=>{const i=new Image();i.src=CDN+c.img+"?width=900"});
+
+// thumbs
+$("#thumbs").innerHTML=C.map((c,i)=>`<button class="th" data-i="${i}" aria-label="${c.name}, ${c.color}"><span class="pill">Vald</span><span class="no">0${i+1}</span><img src="${CDN+c.img}?width=200" alt=""><span class="nm">${c.name}</span></button>`).join("");
+
+function setTheme(t){for(const k in t)stage.style.setProperty("--"+k,t[k]); document.querySelector('meta[name=theme-color]').content=t.bgB}
+function setWord(txt){word.innerHTML=[...txt.toUpperCase()].map(ch=>`<span class="l"><span>${ch}</span></span>`).join("")}
+function staggerWord(cls,step){word.className="word "+cls;$$("#word .l>span").forEach((s,i)=>s.style.transitionDelay=(i*step)+"ms")}
+function meta(){
+ const c=C[cur];
+ $("#kick").textContent=`0${cur+1} / ${c.name}`;
+ $("#count").innerHTML=`0${cur+1} <i>/ 0${C.length}</i>`;
+ $$(".th").forEach((b,i)=>b.classList.toggle("on",i===cur));
+ $("#mName").textContent=`Antidragsele · ${c.name}`;
+ $("#cName").textContent=c.name;
+ $("#cSele").src=CDN+c.img+"?width=400";
+ $("#upTxt").textContent=`${c.color} · 249 kr`;
+}
+function go(n,manual){
+ n=(n+C.length)%C.length;
+ if(n===cur||busy)return;
+ busy=true; const dir=n>cur?1:-1; cur=n;
+ setTheme(C[cur].t); meta();
+ if(reduce){setWord(C[cur].name);img.src=CDN+C[cur].img+"?width=900";busy=false;return restart(manual)}
+ staggerWord("out",16);
+ prod.className="prod out"; prod.style.setProperty("--d",dir);
+ setTimeout(()=>{
+  setWord(C[cur].name); staggerWord("pre",0);
+  img.src=CDN+C[cur].img+"?width=900";
+  prod.className="prod pre";
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{staggerWord("in",34);prod.className="prod in"}));
+  setTimeout(()=>busy=false,520);
+ },380);
+ restart(manual);
+}
+function restart(manual){
+ clearTimeout(timer); startT=performance.now();
+ if(manual&&size>=0){return} // stop autoplay once shopper is engaged
+ timer=setTimeout(()=>go(cur+1),AUTOPLAY);
+}
+let engaged=false;
+function tickProg(){
+ const p=engaged?0:Math.min(1,(performance.now()-startT)/AUTOPLAY);
+ $("#progBar").style.width=(p*100)+"%";
+ requestAnimationFrame(tickProg);
+}
+
+// controls
+$("#thumbs").addEventListener("click",e=>{const b=e.target.closest(".th");if(b){engage();go(+b.dataset.i,true)}});
+$("#prev").onclick=()=>{engage();go(cur-1,true)};
+$("#next").onclick=()=>{engage();go(cur+1,true)};
+function engage(){engaged=true;clearTimeout(timer)}
+document.addEventListener("keydown",e=>{
+ if(e.target.closest("input,textarea"))return;
+ if(e.key==="ArrowRight"){engage();go(cur+1,true)}
+ else if(e.key==="ArrowLeft"){engage();go(cur-1,true)}
+ else if(/^[1-4]$/.test(e.key)){pickSize(+e.key-1)}
+ else if(e.key.toLowerCase()==="b"){add()}
+ else if(e.key==="Escape"){closeCart()}
+});
+// swipe on product
+let sx=null;
+$("#prodWrap").addEventListener("touchstart",e=>sx=e.touches[0].clientX,{passive:true});
+$("#prodWrap").addEventListener("touchend",e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40){engage();go(cur+(dx<0?1:-1),true)}sx=null});
+// pause on hover
+stage.addEventListener("mouseenter",()=>{if(!engaged)clearTimeout(timer)});
+stage.addEventListener("mouseleave",()=>{if(!engaged)restart()});
+
+// sizes
+function pickSize(i){size=i;engage();$$("#sizes button").forEach((b,j)=>b.classList.toggle("on",j===i));$("#hint").textContent=`Storlek ${SZ[i]} vald. Fel storlek? Byt gratis.`}
+$("#sizes").addEventListener("click",e=>{const b=e.target.closest("button");if(b)pickSize(+b.dataset.s)});
+
+// parallax
+if(!reduce&&matchMedia("(pointer:fine)").matches){
+ let tx=0,ty=0,x=0,y=0;
+ stage.addEventListener("mousemove",e=>{const r=stage.getBoundingClientRect();tx=(e.clientX-r.left)/r.width-.5;ty=(e.clientY-r.top)/r.height-.5});
+ (function loop(){x+=(tx-x)*.06;y+=(ty-y)*.06;
+  $("#prodWrap").style.transform=`translate(${x*-26}px,${y*-18}px)`;
+  word.style.transform=`translate(${x*14}px,${y*8}px)`;
+  $$(".hex").forEach((h,i)=>h.style.transform=`translate(${x*(i%2?40:-34)}px,${y*(i%2?24:-20)}px)`);
+  requestAnimationFrame(loop)})();
+}
+
+// ---------- cart ----------
+let cart=[];
+try{cart=JSON.parse(localStorage.getItem("vp_cart")||"[]")}catch(e){}
+function save(){try{localStorage.setItem("vp_cart",JSON.stringify(cart))}catch(e){}}
+function total(){return cart.reduce((s,i)=>s+i.p*i.q,0)}
+function count(){return cart.reduce((s,i)=>s+i.q,0)}
+function addLine(line){const f=cart.find(x=>x.vid===line.vid);if(f)f.q++;else cart.push({...line,q:1});save();render()}
+function shipText(t){return t>=FREE?"Du har <b>fri frakt</b>":`<b>${FREE-t} kr</b> kvar till fri frakt`}
+function render(){
+ const t=total();
+ $("#bagN").textContent=count();
+ $("#shipTxt").innerHTML=cart.length?shipText(t):`Fri frakt över <b>${FREE} kr</b>`;
+ $("#shipFill").style.width=Math.min(100,t/FREE*100)+"%";
+ $("#dship").innerHTML=shipText(t)+`<div class="track"><div class="fill" style="width:${Math.min(100,t/FREE*100)}%"></div></div>`;
+ $("#items").innerHTML=cart.length?cart.map((i,k)=>`<div class="it"><div class="im"><img src="${i.img}" alt=""></div><div><h4>${i.title}</h4><small>${i.sub}</small><div class="qty"><button data-k="${k}" data-d="-1" aria-label="Minska">−</button><span>${i.q}</span><button data-k="${k}" data-d="1" aria-label="Öka">+</button></div></div><div class="pr">${i.p*i.q} kr</div></div>`).join(""):`<div class="empty">Varukorgen är tom.</div>`;
+ $("#tot").textContent=t+" kr";
+ const hasLeash=cart.some(i=>i.kind==="leash");
+ $("#up").style.display=hasLeash?"none":"grid";
+ $("#go").href=cart.length?`${SHOP}/cart/${cart.map(i=>i.vid+":"+i.q).join(",")}`:"#";
+}
+$("#items").addEventListener("click",e=>{const b=e.target.closest("button[data-k]");if(!b)return;const i=cart[+b.dataset.k];i.q+=+b.dataset.d;if(i.q<=0)cart.splice(+b.dataset.k,1);save();render()});
+function openCart(){document.body.classList.add("open")}
+function closeCart(){document.body.classList.remove("open")}
+$("#bagBtn").onclick=openCart;$("#close").onclick=closeCart;$("#scrim").onclick=closeCart;
+$("#go").addEventListener("click",e=>{if(!cart.length)e.preventDefault()});
+
+function seleLine(){const c=C[cur];return{vid:c.v[size],kind:"sele",title:"Antidragsele",sub:`${c.name} (${c.color}) · ${SZ[size]}`,p:449,img:CDN+c.img+"?width=200"}}
+function leashLine(){const c=C[cur];return{vid:c.leash,kind:"leash",title:"Vardagskoppel",sub:c.color,p:249,img:CDN+"vinterpromenad-paketet-3.jpg?width=200"}}
+function needSize(){
+ if(size>=0)return false;
+ const s=$("#sizes");s.classList.remove("shake");void s.offsetWidth;s.classList.add("shake");
+ $("#hint").textContent="Välj en storlek först.";
+ if(window.innerWidth<=860)$("#sele").scrollIntoView({behavior:"smooth",block:"center"});
+ else if(window.scrollY>200)window.scrollTo({top:0,behavior:"smooth"});
+ return true;
+}
+function fly(then){
+ if(reduce){then();return}
+ const from=img.getBoundingClientRect(), to=$("#bagBtn").getBoundingClientRect();
+ if(from.bottom<0||from.top>innerHeight){then();return}
+ const f=document.createElement("img");f.src=img.src;f.className="flyer";document.body.appendChild(f);
+ const x0=from.left+from.width/2-55,y0=from.top+from.height/2-50,x2=to.left+to.width/2-55,y2=to.top+to.height/2-50;
+ const cx=(x0+x2)/2,cy=Math.min(y0,y2)-220,frames=[];
+ for(let i=0;i<=24;i++){const t=i/24,u=1-t;const x=u*u*x0+2*u*t*cx+t*t*x2,y=u*u*y0+2*u*t*cy+t*t*y2;frames.push({transform:`translate(${x}px,${y}px) scale(${1.6-1.35*t}) rotate(${-18*t}deg)`,opacity:t>.9?1-(t-.9)*10:1})}
+ f.animate(frames,{duration:950,easing:"cubic-bezier(.45,0,.2,1)"}).onfinish=()=>{f.remove();const b=$("#bagBtn");b.classList.add("bump");setTimeout(()=>b.classList.remove("bump"),450);then()};
+}
+function add(){if(needSize())return;const l=seleLine();fly(()=>{addLine(l);setTimeout(openCart,250)})}
+$("#addBtn").onclick=add;$("#mAdd").onclick=add;
+$("#comboBtn").onclick=()=>{if(needSize())return;addLine(seleLine());addLine(leashLine());openCart()};
+$("#upAdd").onclick=()=>addLine(leashLine());
+
+// FAQ
+$$(".q button").forEach(b=>b.onclick=()=>b.parentElement.classList.toggle("on"));
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("vis");io.unobserve(e.target)}}),{threshold:.15});
+$$(".rv").forEach((el,i)=>{el.style.transitionDelay=(i%3)*90+"ms";io.observe(el)});
+// mobile sticky bar
+const ab=new IntersectionObserver(([e])=>$("#mbar").classList.toggle("show",!e.isIntersecting&&e.boundingClientRect.top<0),{threshold:0});
+ab.observe($("#addBtn"));
+
+// ---------- intro ----------
+setTheme(C[cur].t); setWord(C[cur].name); meta(); render();
+img.src=CDN+C[cur].img+"?width=900";
+staggerWord("pre",0);
+let introDone=false;
+const intro=()=>{
+ if(introDone)return; introDone=true; img.onload=null;
+ requestAnimationFrame(()=>{
+  stage.classList.remove("intro");
+  prod.style.transition="opacity .9s ease .25s, transform 1.1s cubic-bezier(.16,1,.3,1) .25s";
+  staggerWord("in",40);
+  $$(".hex").forEach((h,i)=>h.style.transition=`opacity .8s ease ${.6+i*.12}s, transform .8s cubic-bezier(.16,1,.3,1) ${.6+i*.12}s`);
+  setTimeout(()=>{prod.style.transition="";$$(".hex").forEach(h=>h.style.transition="")},2000);
+  restart(); tickProg();
+ });
+};
+if(img.complete)intro();else{img.onload=intro;setTimeout(intro,1500)}
+})();
+</script>
+</body>
+</html>
