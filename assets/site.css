@@ -246,7 +246,8 @@ footer .bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;b
  .pdp{padding:78px 18px 40px}
  .bigword{top:84px;font-size:calc(var(--fs,1)*26vw)}
  .pgrid{grid-template-columns:1fr;gap:20px;min-height:0}
- .hexb{width:80px;height:90px;right:-6px;top:-16px}
+ .hexb{width:80px;height:90px}.hexb.h1{right:8px;top:8px}
+ .hdr .lbl{display:none}
  .hexb b{font-size:15px}.hexb div{font-size:9px;padding:0 8px}
  .chip3d{font-size:12px;padding:8px 12px}
  .chip3d.a{left:6px}.chip3d.b{right:6px}

@@ -110,8 +110,7 @@ def pdp(p):
     mq = marquee([p["short"], p["feats"][0][0], p["feats"][1][0], "Fri frakt över 499 kr", "30 dagars öppet köp"])
     hint = E(p.get("sizeHint", "")) if any(o["kind"] == "size" for o in opts) else ""
     out = head(f'{p["title"]} – Varmpaw', p["lead"][:155], th["bgB"])
-    out += f'''{header()}
-<section class="pdp themed" style="{style}"><div class="grain"></div><div class="bigword pre" id="bigword" aria-hidden="true"></div>
+    out += f'''<section class="pdp themed" style="{style}">{header()}<div class="grain"></div><div class="bigword pre" id="bigword" aria-hidden="true"></div>
 <div class="pgrid">
  <div><div class="scene"><div class="card3d{' cut' if cut else ''}" id="card3d"><div class="face prod" id="face"><img id="mainImg" src="{first_img}" alt="{E(p["title"])}" width="1000" height="1000"></div><div class="floor"></div>
   <div class="hexb h1"><div><b>{E(hx[0])}</b>{E(hx[1])}</div></div><span class="chip3d a">{E(ch[0])}</span><span class="chip3d b">{E(ch[1])}</span></div></div>
@@ -162,7 +161,7 @@ def home():
     mob_css = "\n".join(old[236:277])           # mobile hero rules
     hero_css = re.sub(r"/\* flyer \*/\n.*\n", "", hero_css)
     css = scope_css(hero_css) + "\n@media (max-width:860px){\n" + scope_css(mob_css) + "\n}\n#stage{--u:min(calc(100vw / 1440),calc(100vh / 900))}@media (max-width:860px){#stage{--u:calc(100vw / 390)}}"
-    css += "\n#stage .info h1 a{text-decoration:none}#stage .more{display:inline-block;margin-top:12px;font-size:calc(13*var(--u));font-weight:800;color:var(--ink)}@media(max-width:860px){#stage .lbl{display:none}}"
+    css += "\n#stage .info h1 a{text-decoration:none}#stage .prod img{width:100%;height:100%;object-fit:contain}#stage .more{display:inline-block;margin-top:12px;font-size:calc(13*var(--u));font-weight:800;color:var(--ink)}@media(max-width:860px){#stage .lbl{display:none}}"
     C = [{"id": c, "name": HW[c], "color": c, "img": HCUT[c].split("/")[-1].split("?")[0],
           "v": [46646879518927 + (["Svart","Röd","Blå","Lila","Rosa","Grön"].index(c) * 4 + k) * STEP for k in range(4)], "t": HT[c]}
          for c in ["Svart", "Röd", "Blå", "Lila", "Rosa", "Grön"]]
