@@ -83,7 +83,7 @@ function sizeIndex(){const so=P.options.find(o=>o.kind==="size");return so?so.va
 function update(){
  const v=variant();
  const price=v?v.p:Math.min(...P.variants.filter(x=>P.options.every((o,i)=>!sel[o.name]||x.o[i]===sel[o.name])).map(x=>x.p));
- $("#price").textContent=(v?"":"från ")+price+" kr";
+ const uni=new Set(P.variants.map(x=>x.p)).size===1;$("#price").textContent=(v||uni?"":"från ")+price+" kr";
  if(P.sep){const si=Math.max(0,sizeIndex()),s=Array.isArray(P.sep)?P.sep[si]:P.sep;const sv=v?v.p:price;$("#sep").textContent=s+" kr";$("#save").textContent="Spara "+(s-sv)+" kr";$("#valSep")&&( $("#valSep").textContent=s+" kr");$("#valNow")&&($("#valNow").textContent=sv+" kr")}
  P.options.forEach(o=>{const l=$(`[data-lab="${o.name}"]`);if(l)l.textContent=sel[o.name]||"Välj";$$(`[data-opt="${o.name}"] button`).forEach(b=>b.classList.toggle("on",b.dataset.v===sel[o.name]))});
  $("#mPrice").textContent=price+" kr";
