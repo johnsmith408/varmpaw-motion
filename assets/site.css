@@ -68,6 +68,7 @@ img{display:block;max-width:100%}
 
 .info .crumb{font-size:13px;font-weight:700;color:var(--sub);text-decoration:none;letter-spacing:.06em;text-transform:uppercase}
 .info h1{font-size:clamp(36px,4.2vw,62px);font-weight:900;line-height:.95;letter-spacing:-.045em;margin:12px 0 14px}
+.info .subt{font-size:19px;font-weight:800;margin:-4px 0 12px;color:var(--ink);opacity:.9}
 .info .lead{font-size:17px;line-height:1.5;color:var(--sub);margin-bottom:18px;max-width:520px}
 .checks{list-style:none;margin:0 0 20px;display:grid;gap:7px}
 .checks li{font-size:15px;font-weight:600;padding-left:26px;position:relative}
@@ -250,7 +251,8 @@ footer .bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;b
  .chip3d.a{left:6px}.chip3d.b{right:6px}
  .pdp .thumbs button{flex-basis:60px;height:60px}
  .info h1{font-size:34px}
- .info .lead{font-size:15px}
+ .info .subt{font-size:19px;font-weight:800;margin:-4px 0 12px;color:var(--ink);opacity:.9}
+.info .lead{font-size:15px}
  .pricerow b{font-size:32px}
  .sec{padding:70px 20px}
  .split{grid-template-columns:1fr;gap:34px}

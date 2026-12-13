@@ -85,7 +85,7 @@ def pdp(p):
     sepblock = '<s class="sep" id="sep"></s><span class="save" id="save"></span>' if p.get("sep") else ""
     thumbs = "".join(f'<button data-src="{im}" aria-label="Bild {i+1}"><img src="{im.replace("width=1100","width=160")}" alt="" loading="lazy"></button>' for i, im in enumerate(p["images"]))
     hx = p["hex"]; ch = p["chips"]
-    title_html = E(p["title"]) + (f'<br><span style="font-size:.45em;letter-spacing:-.02em;font-weight:700;opacity:.85">{E(p["sub"])}</span>' if p.get("sub") else "")
+    title_html = "<h1>" + E(p["title"]) + "</h1>" + (f'<div class="subt">{E(p["sub"])}</div>' if p.get("sub") else "")
     crumbs = f'<a class="crumb" href="/">Varmpaw</a> <span style="opacity:.5">/</span> <a class="crumb" href="/#alla">{E(p["cat"])}</a>'
 
     feats = "".join(f'<div class="f tilt rv"><div class="ic z">{i+1}</div><h3>{E(t)}</h3><p>{E(d)}</p></div>' for i, (t, d) in enumerate(p["feats"]))
@@ -116,7 +116,7 @@ def pdp(p):
  <div><div class="scene"><div class="card3d{' cut' if cut else ''}" id="card3d"><div class="face prod" id="face"><img id="mainImg" src="{first_img}" alt="{E(p["title"])}" width="1000" height="1000"></div><div class="floor"></div>
   <div class="hexb h1"><div><b>{E(hx[0])}</b>{E(hx[1])}</div></div><span class="chip3d a">{E(ch[0])}</span><span class="chip3d b">{E(ch[1])}</span></div></div>
   <div class="thumbs" id="thumbs">{thumbs}</div></div>
- <div class="info">{crumbs}<h1>{title_html}</h1><p class="lead">{E(p["lead"])}</p><ul class="checks">{checks}</ul>
+ <div class="info">{crumbs}{title_html}<p class="lead">{E(p["lead"])}</p><ul class="checks">{checks}</ul>
   <div class="pricerow"><b id="price">{minp(p)} kr</b>{sepblock}</div><div class="vat">Inkl. moms. Fri frakt över 499 kr.</div>
   {oh}<div class="hint" id="hint">{hint}</div>
   <button class="atc" id="atc">Lägg i varukorgen</button>
@@ -163,7 +163,7 @@ def home():
     hero_css = re.sub(r"/\* flyer \*/\n.*\n", "", hero_css)
     css = scope_css(hero_css) + "\n@media (max-width:860px){\n" + scope_css(mob_css) + "\n}\n#stage{--u:min(calc(100vw / 1440),calc(100vh / 900))}@media (max-width:860px){#stage{--u:calc(100vw / 390)}}"
     css += "\n#stage .info h1 a{text-decoration:none}#stage .more{display:inline-block;margin-top:12px;font-size:calc(13*var(--u));font-weight:800;color:var(--ink)}@media(max-width:860px){#stage .lbl{display:none}}"
-    C = [{"id": c, "name": HW[c], "color": c, "img": HCUT[c].split("files/")[1].split("?")[0],
+    C = [{"id": c, "name": HW[c], "color": c, "img": HCUT[c].split("/")[-1].split("?")[0],
           "v": [46646879518927 + (["Svart","Röd","Blå","Lila","Rosa","Grön"].index(c) * 4 + k) * STEP for k in range(4)], "t": HT[c]}
          for c in ["Svart", "Röd", "Blå", "Lila", "Rosa", "Grön"]]
     hero = f'''<section class="stage intro" id="stage" aria-label="Välj färg"><div class="grain"></div><div class="frame" id="frame">
