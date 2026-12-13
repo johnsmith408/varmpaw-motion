@@ -21,7 +21,7 @@ def T(a,b,d,g,ink,sub,acc,accInk,word):
     return {"bgA":a,"bgB":b,"deep":d,"glow":g,"ink":ink,"sub":sub,"acc":acc,"accInk":accInk,"word":word}
 NIGHT = T("#1b2233","#0b1020","#03050c","#2a3b66","#eef3ff","#aab6d6","#c8ff3a","#0c1200","#ffffff12")
 SAND  = T("#efe3cf","#c9ad84","#6d5436","#fff4e2","#2a1f14","#5a4632","#2a1f14","#fff4e2","#ffffff55")
-ICE   = T("#bfe4ff","#4b86c8","#12325e","#eaf6ff","#f5fbff","#dcefff","#ffe14a","#10233f","#ffffff2c")
+ICE   = T("#7fbcec","#2f6db3","#12325e","#eaf6ff","#f5fbff","#dcefff","#ffe14a","#10233f","#ffffff2c")
 PETROL= T("#4fb0b8","#1f6f78","#0b3337","#b8eef0","#f2fffe","#cdeeee","#ffe14a","#0b3337","#ffffff24")
 MINT  = T("#bfeedd","#5fbf9f","#1d5a48","#ecfff7","#10372b","#1f5a47","#10372b","#ecfff7","#ffffff50")
 EMBER = T("#ffb067","#e2672a","#6b2508","#ffe0bd","#fff7ef","#ffe2c7","#141414","#ffe14a","#ffffff2a")
