@@ -131,7 +131,7 @@ def pdp(p):
 <section class="sec dark ringsec"><div class="wrap"><div class="rv" style="text-align:center"><div class="eyebrow">360°</div><h2 class="h2">Se den från alla håll.</h2></div>
 <div class="ringstage"><div class="ring">{ring}</div></div><p class="ringhint">Dra för att snurra</p></div></section>
 <section class="sec sandbg"><div class="wrap"><div class="rv"><div class="eyebrow">Tre steg</div><h2 class="h2">Enkelt från dag ett.</h2></div><div class="how">{steps}</div></div></section>
-<section class="sec"><div class="wrap"><div class="rv"><div class="eyebrow">Passar bra ihop</div><h2 class="h2">Komplettera.</h2></div><div class="pgrid2" style="grid-template-columns:repeat(3,1fr)">{cross}</div></div></section>
+<section class="sec"><div class="wrap"><div class="rv"><div class="eyebrow">Passar bra ihop</div><h2 class="h2">Komplettera.</h2></div><div class="pgrid2 g3">{cross}</div></div></section>
 <section class="sec sandbg"><div class="wrap"><div class="rv"><div class="eyebrow">Frågor</div><h2 class="h2">Bra att veta.</h2></div>{faq}{GUAR}</div></section>
 {FOOT}
 <div class="mbar" id="mbar"><div>{E(p["short"])}<b id="mPrice">{minp(p)} kr</b></div><button id="mAdd">Köp nu</button></div>
@@ -225,7 +225,7 @@ def home():
 <div class="stat"><div><b>4</b><small>delar i paketet</small></div><div><b>447 kr</b><small>sparar du</small></div><div><b>5</b><small>storlekar</small></div></div>
 <a class="btnx" href="/p/lugn-hund-paketet/">Se Lugn hund-paketet</a></div>
 <div class="s3d"><div class="inner"><img src="{thumb(feat_lugn,1000)}" alt="Lugn hund-paketet" loading="lazy"></div></div></div></section>
-<section class="sec" id="paket"><div class="wrap"><div class="rv"><div class="eyebrow">Paket</div><h2 class="h2">Köp smartare.</h2><p class="leadp">Våra paket är billigare än att köpa delarna var för sig.</p></div><div class="pgrid2" style="grid-template-columns:repeat(3,1fr)">{bgrid}</div><div class="pgrid2" style="grid-template-columns:repeat(2,1fr);margin-top:18px">{bgrid2}</div></div></section>
+<section class="sec" id="paket"><div class="wrap"><div class="rv"><div class="eyebrow">Paket</div><h2 class="h2">Köp smartare.</h2><p class="leadp">Våra paket är billigare än att köpa delarna var för sig.</p></div><div class="pgrid2 g3">{bgrid}{bgrid2}</div></div></section>
 <section class="sec dark ringsec"><div class="wrap"><div class="rv" style="text-align:center"><div class="eyebrow">Hela kollektionen</div><h2 class="h2">Snurra runt.</h2></div><div class="ringstage"><div class="ring">{ring}</div></div><p class="ringhint">Dra för att snurra</p></div></section>
 <section class="sec"><div class="wrap split"><div class="rv"><div class="eyebrow">Så funkar antidragselen</div><h2 class="h2">Hunden drar.<br>Selen svänger.</h2><p class="leadp">Med kopplet i frontringen leds draget åt sidan och hunden vänder sig mot dig. Ni går i samma takt, helt utan ryck.</p><a class="btnx" href="/p/antidragsele/">Till antidragselen</a></div>
 <div class="s3d"><div class="inner"><img src="{CDN}vinterpromenad-paketet-4.jpg?width=1000" alt="" loading="lazy"></div></div></div></section>
